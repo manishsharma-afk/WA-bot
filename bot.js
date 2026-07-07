@@ -314,7 +314,7 @@ client.on("message", async (message) => {
           title: "Kleeto Legal Deck",
         },
         16: {
-          path: "files/ppt/Kleeto Cost_Benefit_Analysis (1).pdf",
+          path: "/files/ppt/Kleeto Cost_Benefit_Analysis (1).pdf",
           title: "Cost Benefit analysis",
         },
       };
