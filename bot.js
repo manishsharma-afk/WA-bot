@@ -48,6 +48,7 @@ const salesUsers = {
   918851687441: { name: "pankaj", email: "pankaj.mishra@kleeto.in" },
   919811202742: { name: "Rajeev", email: "rajeev.jamwal@kleeto.in" },
   916005949576: { name: "Nero", email: "rgtheking01@gmail.com" },
+  917015709924: { name: "Govind", email: "govind.bhardwaj@kleeto.in" },
   917891420139: { name: "Prakash", email: "prakash.sharma@kleeto.in" },
   919910028249: { name: "Naresh", email: "naresh.chand1@kleeto.in" },
 };
@@ -87,6 +88,7 @@ function salesPptMenu() {
     "13. Kleeto Operations",
     "14. Kleeto Finance Functions",
     "15. Kleeto Legal Deck",
+    "16. Cost Benefit Analysis",
     "",
     "0. Back",
   ].join("\n");
@@ -310,6 +312,10 @@ client.on("message", async (message) => {
         15: {
           path: "/files/ppt/Kleeto_Legal_Deck_ (1).pptx",
           title: "Kleeto Legal Deck",
+        },
+        16: {
+          path: "/files/ppt/Kleeto_Legal_Deck_ (1).pptx",
+          title: "Cost Benefit analysis",
         },
       };
 
